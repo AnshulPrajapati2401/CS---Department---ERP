@@ -26,4 +26,8 @@ db.sqlite3-journal
 *.swp
 *.swo
 
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
 overview/
